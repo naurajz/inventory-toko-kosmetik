@@ -1,0 +1,122 @@
+:root {
+    --pink-50: #FFF5F8;
+    --pink-100: #FFE4EC;
+    --pink-200: #FBCFE0;
+    --pink-300: #F7B2CC;
+    --pink-400: #F28CB1;
+    --pink-500: #EC77A3;
+    --pink-700: #C2477E;
+    --text: #4A2B3A;
+    --muted: #8E6B7B;
+    --white: #FFFFFF;
+
+    --sukses-bg: #D8F0E4;  --sukses-tx: #2F6B50;
+    --peringatan-bg: #FFF0C7; --peringatan-tx: #7A5A00;
+    --bahaya-bg: #FADADD;  --bahaya-tx: #9B2C3A;
+    --abu-bg: #E9E4E7;     --abu-tx: #5E5058;
+
+    --bs-body-font-family: 'Nunito', sans-serif;
+    --bs-body-color: var(--text);
+    --bs-body-bg: var(--pink-50);
+    --bs-link-color: var(--pink-700);
+    --bs-link-hover-color: var(--pink-500);
+}
+
+body { font-family: 'Nunito', sans-serif; background: var(--pink-50); color: var(--text); }
+a { color: var(--pink-700); }
+.text-muted-pink { color: var(--muted); }
+.judul-halaman { color: var(--pink-700); font-weight: 800; }
+
+/* Navbar */
+.app-navbar { background: var(--white); border-bottom: 1px solid var(--pink-200); min-height: 62px; display: flex; justify-content: space-between; }
+.app-navbar .navbar-brand { color: var(--pink-700); font-weight: 800; }
+
+/* Sidebar */
+.sidebar { background: var(--pink-100); --bs-offcanvas-width: 270px; }
+.sidebar .offcanvas-header { border-bottom: 1px solid var(--pink-200); color: var(--pink-700); }
+@media (min-width: 992px) {
+    .sidebar-col { width: 260px; flex: 0 0 260px; background: var(--pink-100); min-height: calc(100vh - 62px); }
+}
+.menu-grup { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: .9rem .85rem .35rem; font-weight: 800; }
+.menu-item { display: flex; align-items: center; gap: .65rem; padding: .6rem .85rem; border-radius: 10px; color: var(--text); text-decoration: none; font-weight: 600; margin-bottom: 2px; }
+.menu-item i { color: var(--pink-700); font-size: 1.05rem; }
+a.menu-item:hover { background: var(--pink-200); color: var(--text); }
+.menu-item.aktif { background: var(--pink-300); color: var(--text); }
+.menu-nonaktif { color: var(--muted); cursor: default; }
+.menu-nonaktif i { color: var(--muted); }
+.badge-segera { margin-left: auto; background: var(--white); color: var(--pink-700); border: 1px solid var(--pink-200); border-radius: 999px; padding: .05rem .5rem; font-size: .7rem; font-weight: 700; }
+
+.app-main { min-width: 0; }
+
+/* Kartu */
+.kartu { background: var(--white); border-radius: 14px; border: 1px solid var(--pink-100); box-shadow: 0 4px 16px rgba(194, 71, 126, .10); padding: 1.25rem; }
+
+/* Tombol */
+.btn { --bs-btn-border-radius: 10px; font-weight: 700; }
+.btn-primary {
+    --bs-btn-color: var(--text); --bs-btn-bg: var(--pink-400); --bs-btn-border-color: var(--pink-400);
+    --bs-btn-hover-color: var(--text); --bs-btn-hover-bg: var(--pink-500); --bs-btn-hover-border-color: var(--pink-500);
+    --bs-btn-active-color: var(--text); --bs-btn-active-bg: var(--pink-500); --bs-btn-active-border-color: var(--pink-500);
+    --bs-btn-focus-shadow-rgb: 242, 140, 177;
+    --bs-btn-disabled-color: var(--text); --bs-btn-disabled-bg: var(--pink-300); --bs-btn-disabled-border-color: var(--pink-300);
+}
+.btn-garis {
+    --bs-btn-color: var(--pink-700); --bs-btn-bg: transparent; --bs-btn-border-color: var(--pink-300);
+    --bs-btn-hover-color: var(--text); --bs-btn-hover-bg: var(--pink-200); --bs-btn-hover-border-color: var(--pink-300);
+    --bs-btn-active-color: var(--text); --bs-btn-active-bg: var(--pink-200); --bs-btn-active-border-color: var(--pink-300);
+    --bs-btn-focus-shadow-rgb: 242, 140, 177;
+}
+.btn-ikon { background: transparent; border: 1px solid var(--pink-300); color: var(--pink-700); border-radius: 10px; font-size: 1.2rem; line-height: 1; padding: .3rem .55rem; }
+
+/* Form */
+.form-label { font-weight: 700; }
+.form-control, .form-select { border-radius: 10px; border-color: var(--pink-300); color: var(--text); }
+.form-control:focus, .form-select:focus { border-color: var(--pink-400); box-shadow: 0 0 0 .2rem rgba(242, 140, 177, .25); }
+
+/* Tabel */
+.table { --bs-table-bg: transparent; --bs-table-color: var(--text); --bs-table-hover-bg: var(--pink-200); --bs-table-hover-color: var(--text); --bs-table-border-color: var(--pink-100); }
+.table thead th { --bs-table-bg: var(--pink-100); color: var(--text); font-weight: 800; border-bottom-color: var(--pink-200); }
+
+/* Badge status */
+.badge-status { display: inline-block; padding: .3em .75em; border-radius: 999px; font-weight: 700; font-size: .8rem; }
+.badge-sukses { background: var(--sukses-bg); color: var(--sukses-tx); }
+.badge-peringatan { background: var(--peringatan-bg); color: var(--peringatan-tx); }
+.badge-bahaya { background: var(--bahaya-bg); color: var(--bahaya-tx); }
+.badge-abu { background: var(--abu-bg); color: var(--abu-tx); }
+
+/* Alert / flash */
+.alert { border: 0; border-radius: 12px; font-weight: 600; }
+.alert-sukses { background: var(--sukses-bg); color: var(--sukses-tx); }
+.alert-bahaya { background: var(--bahaya-bg); color: var(--bahaya-tx); }
+
+/* Login & 403 */
+.halaman-tengah { min-height: 100vh; display: grid; place-items: center; padding: 1rem; }
+.kartu-sempit { width: 100%; max-width: 400px; }
+.logo-bulat { width: 56px; height: 56px; border-radius: 50%; background: var(--pink-100); color: var(--pink-700); display: grid; place-items: center; font-size: 1.6rem; margin: 0 auto .75rem; }
+
+/*Stok*/
+.badge-bahaya { background:#FADADD; color:#9B2C3A; }
+.badge-abu    { background:#ECE7EA; color:#6B5A63; }
+
+/*dashboard*/
+.kartu-dashboard { color: var(--text); transition: background .15s, transform .15s; }
+.kartu-dashboard:hover { background: var(--pink-100); transform: translateY(-2px); color: var(--text); }
+.kartu-angka { font-size: 1.6rem; font-weight: 800; color: var(--pink-700); }
+.kartu-ikon { font-size: 2rem; color: var(--pink-400); }
+
+/* Paginasi */
+.pagination {
+    --bs-pagination-color: var(--pink-700);
+    --bs-pagination-hover-color: var(--text);
+    --bs-pagination-hover-bg: var(--pink-200);
+    --bs-pagination-hover-border-color: var(--pink-300);
+    --bs-pagination-border-color: var(--pink-200);
+    --bs-pagination-active-color: var(--text);
+    --bs-pagination-active-bg: var(--pink-400);
+    --bs-pagination-active-border-color: var(--pink-400);
+    --bs-pagination-focus-color: var(--text);
+    --bs-pagination-focus-bg: var(--pink-100);
+    --bs-pagination-focus-box-shadow: 0 0 0 .2rem rgba(242, 140, 177, .25);
+    --bs-pagination-disabled-color: var(--muted);
+}
+

@@ -1,23 +1,13 @@
 @extends('layouts.app')
 
+@section('title', 'Dashboard')
+
 @section('content')
-<div class="container">
-    <div class="row justify-content-center">
-        <div class="col-md-8">
-            <div class="card">
-                <div class="card-header">{{ __('Dashboard') }}</div>
+    <h1 class="h3 judul-halaman mb-3">Dashboard</h1>
 
-                <div class="card-body">
-                    @if (session('status'))
-                        <div class="alert alert-success" role="alert">
-                            {{ session('status') }}
-                        </div>
-                    @endif
-
-                    {{ __('You are logged in!') }}
-                </div>
-            </div>
-        </div>
+    <div class="kartu">
+        <h2 class="h5 fw-bold mb-1">Halo, {{ session('username') }}!</h2>
+        <p class="mb-2">Anda masuk sebagai <span class="badge-status badge-sukses">{{ session('nama_role') }}</span></p>
+        <p class="text-muted-pink mb-0">Dashboard lengkap akan tersedia di tahap berikutnya.</p>
     </div>
-</div>
 @endsection
